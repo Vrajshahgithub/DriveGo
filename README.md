@@ -1,4 +1,4 @@
-# <h1 align="center">DriveGo – Car Rental Management System</h1>
+# <h1 align="center">DriveGo</h1>
 
 <p align="center">
   A full-stack car rental web application built using the MERN stack.
